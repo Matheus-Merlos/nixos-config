@@ -191,6 +191,7 @@ in
     checkov
     gitleaks
     semgrep
+    trivy
   ]);
 
   environment.gnome.excludePackages = with pkgs; [
