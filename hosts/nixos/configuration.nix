@@ -147,6 +147,8 @@ in
     # Para desenvolvimento
     uv
     kind
+    kubectl
+    helm
     openjdk25
     nodejs_22
     terraform
