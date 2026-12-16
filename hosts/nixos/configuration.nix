@@ -149,6 +149,7 @@ in
     kind
     kubectl
     helm
+    k9s
     openjdk25
     nodejs_22
     terraform
