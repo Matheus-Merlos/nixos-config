@@ -93,6 +93,8 @@ in
 
   console.keyMap = "br-abnt2";
 
+  services.bootvine.enable = true;
+
   services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
