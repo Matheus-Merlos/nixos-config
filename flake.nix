@@ -10,7 +10,7 @@
     };
 
     bootvine = {
-      url = "git+https://codeberg.org/wvhulle/bootvine";
+      url = "git+https://github.com/GabriWar/bootvine";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
