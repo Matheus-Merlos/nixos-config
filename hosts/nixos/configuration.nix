@@ -82,13 +82,14 @@ in
 
   services.xserver = {
     enable = true;
-    displayManager.gdm.enable = true;
-    desktopManager.gnome.enable = true;
     xkb = {
       layout = "br";
       variant = "";
     };
   };
+
+  services.desktopManager.gnome.enable = true;
+  services.displayManager.gdm.enable = true;
 
   console.keyMap = "br-abnt2";
 
@@ -129,8 +130,6 @@ in
     tmux
 
     fastfetch
-
-    youtube-music
 
     lm_sensors
     lazydocker
@@ -241,14 +240,14 @@ in
         freetype
         expat
         libGL
-        xorg.libX11
-        xorg.libICE
-        xorg.libSM
-        xorg.libXcursor
-        xorg.libXrandr
-        xorg.libXi
-        xorg.libXext
-        xorg.libXrender
+        libx11
+        libice
+        libsm
+        libxcursor
+        libxrandr
+        libxi
+        libxext
+        libxrender
         # certificados do navegador
         nss
         nspr
