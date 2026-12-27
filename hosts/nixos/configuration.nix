@@ -149,7 +149,6 @@ in
     uv
     kind
     kubectl
-    helm
     k9s
     openjdk25
     nodejs_22
